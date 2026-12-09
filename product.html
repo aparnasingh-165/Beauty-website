@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Glowora - a responsive beauty products website.">
+  <title>Product | Glowora</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">Glow<span>ora</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false">&#9776;</button>
+      <nav class="nav" id="nav">
+        <ul><li><a href="index.html">Home</a></li><li><a href="products.html" class=active>Shop</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li></ul>
+        <div class="auth-links" id="authLinks">
+          <a href="login.html" class="btn btn-outline btn-sm">Login</a>
+          <a href="signup.html" class="btn btn-sm">Sign Up</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <p class="breadcrumb"><a href="index.html">Home</a> / <a href="products.html">Shop</a> / <span id="crumb">Product</span></p>
+        <div class="detail" id="productDetail"></div>
+        <p id="notFound" class="center" hidden>Product not found. <a href="products.html">Back to shop</a></p>
+      </div>
+    </section>
+    <section class="section alt" id="relatedSection" hidden>
+      <div class="container">
+        <h2 class="section-title">You May Also Like</h2>
+        <div class="product-grid" id="relatedGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>Glowora</h3>
+        <p>Skincare, makeup, haircare and fragrance made to bring out your natural glow.</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="products.html">Shop</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Account</h4>
+        <ul>
+          <li><a href="login.html">Login</a></li>
+          <li><a href="signup.html">Sign Up</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="copy">&copy; 2026 Glowora. Student project by Aparna Singh.</p>
+  </footer>
+
+  <script src="js/products-data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
